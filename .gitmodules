@@ -1,0 +1,8 @@
+[submodule "frontend"]
+	path = frontend
+	url = git@github.com:f0xer1/Vavilon-frontend.git
+	branch = main
+[submodule "backend"]
+	path = backend
+	url = git@github.com:f0xer1/Vavilon-backend.git
+	branch = main

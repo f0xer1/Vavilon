@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# JetBrains
+.idea/
+
+# Node
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Cloudflare / Vercel / Netlify local state
+.wrangler/
+.vercel/
+.netlify/
